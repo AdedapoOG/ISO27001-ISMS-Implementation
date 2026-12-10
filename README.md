@@ -4,7 +4,7 @@
 
 A practical ISO/IEC 27001:2022 ISMS documentation project for a simulated UK FinTech organisation, **FinSecure Analytics Ltd**, which provides financial data analytics services to SMEs through a cloud-based platform.
 
-This is a simulated portfolio project, not a live certification engagement. It demonstrates how organisational context, information assets, interested parties, security objectives, policy, risk treatment and control implementation fit together in an ISMS.
+This is an in-progress simulated portfolio project, not a completed implementation or a live certification engagement. It demonstrates how organisational context, information assets, interested parties, security objectives, policy, risk treatment and control implementation fit together in an ISMS.
 
 ## Organisation and assets
 
