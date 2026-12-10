@@ -1,23 +1,52 @@
-# ISO 27001 ISMS Implementation Lab
+# ISO/IEC 27001 ISMS Implementation — Simulated FinTech
 
-## Overview
-This project demonstrates the implementation of an Information Security Management System (ISMS) based on ISO/IEC 27001 standards.
+**By Adedapo Ogunwoolu**
 
-The implementation is performed for a simulated fintech company, **FinSecure Analytics Ltd**, which processes sensitive financial and personal data.
+A practical ISO/IEC 27001:2022 ISMS documentation project for a simulated UK FinTech organisation, **FinSecure Analytics Ltd**, which provides financial data analytics services to SMEs through a cloud-based platform.
 
-## Objectives
-- Understand ISO 27001 requirements
-- Simulate real-world ISMS implementation
-- Develop practical documentation (risk assessment, policies, controls)
+This is a simulated portfolio project, not a live certification engagement. It demonstrates how organisational context, information assets, interested parties, security objectives, policy, risk treatment and control implementation fit together in an ISMS.
 
-## Project Structure
-- 01-Company-Profile → Organisation context
-- 02-ISMS-Scope → Scope definition
-- 03-Risk-Assessment → Risk identification and evaluation
-- 04-Risk-Treatment → Control implementation
+## Organisation and assets
 
-## Key Skills Demonstrated
-- Risk Management
-- ISO 27001 Implementation
-- Security Controls (Annex A)
-- GRC (Governance, Risk, Compliance)
+FinSecure Analytics collects, processes and analyses client financial data. The project profile covers:
+
+- Customer financial data and personally identifiable information
+- Internal company data and application source code
+- Cloud infrastructure, a web-based application and internal databases
+- Microsoft 365 for email and collaboration
+- Splunk for security monitoring
+- Internal analysts, developers and administrators, plus external SME clients
+
+Security objectives focus on protecting the confidentiality of financial data, maintaining the integrity of analytics results, keeping systems available, and complying with UK GDPR and data protection law.
+
+## Artefacts in this repository
+
+- [Company profile](01-Company-Profile/FinSecure-Analytics.md) — business model, infrastructure, key assets, users, locations and security objectives
+- [ISMS scope](docs/01-ISMS-Scope.md) — scope boundaries, information assets, assumptions, dependencies and review cycle
+- [Interested parties register](docs/02-Interested-Parties.md) — customers, employees, regulators, cloud providers, payment processors and business ownership requirements
+- [Information security policy](docs/03-Information-Security-Policy.md) — confidentiality, integrity and availability principles, responsibilities, compliance and review
+- [Risk treatment plan](Risk-Treatment-Plan) — sample risk ratings and treatments covering password policy and log monitoring
+- [Control implementation checklist](Control-Implementation-Checklist) — access control, MFA, logging, incident response and backup checks
+- [Annex A control mapping](controls/Annex-A-Control-Mapping.md) — control-mapping workspace
+- [Evidence](evidence/README.md) — screenshots and diagrams workspace
+
+## Skills demonstrated
+
+- ISO/IEC 27001:2022 ISMS structure and documentation
+- Organisational context and interested-party analysis
+- ISMS scope definition
+- Information security policy writing
+- Risk identification, rating and treatment planning
+- Annex A control thinking, including access control, authentication, logging and monitoring
+- GDPR-conscious handling of financial and personal data
+- Translating business processes and assets into security requirements
+
+## Identity and access focus
+
+The project gives particular attention to user account management and authentication, authorised access, MFA, privileged users and the control of business credentials and access keys. These themes connect the ISMS work to identity governance, including joiner/mover/leaver processes, access reviews and segregation of duties.
+
+## Author
+
+**Adedapo Ogunwoolu** — cybersecurity professional with accounting and FinTech education and project evidence across GRC, identity and access, and security operations.
+
+GitHub: https://github.com/AdedapoOG
