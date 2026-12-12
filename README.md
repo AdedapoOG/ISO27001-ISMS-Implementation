@@ -30,6 +30,20 @@ Security objectives focus on protecting the confidentiality of financial data, m
 - [Annex A control mapping](controls/Annex-A-Control-Mapping.md) — control-mapping workspace
 - [Evidence](evidence/README.md) — screenshots and diagrams workspace
 
+## Artefact status
+
+| Artefact | Status |
+|---|---|
+| Company profile | Drafted |
+| ISMS scope | Drafted |
+| Interested parties register | Drafted |
+| Information security policy | Drafted |
+| Risk treatment plan | Draft — sample risks |
+| Control implementation checklist | Template — unchecked |
+| Annex A control mapping | Placeholder — to complete |
+| Statement of Applicability | Not started |
+| Evidence folder | Placeholder — to populate |
+
 ## Skills demonstrated
 
 - ISO/IEC 27001:2022 ISMS structure and documentation
