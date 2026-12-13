@@ -12,8 +12,9 @@ FinSecure Analytics collects, processes and analyses client financial data. The 
 
 - Customer financial data and personally identifiable information
 - Internal company data and application source code
-- Cloud infrastructure, a web-based application and internal databases
-- Microsoft 365 for email and collaboration
+- Production cloud infrastructure on AWS (UK region), a web-based application and internal databases
+- Microsoft 365 for email and collaboration, with Microsoft Entra ID for staff identity
+- Approximately 80 staff (simulated), single London HQ office with hybrid working; staff devices in scope
 - Splunk for security monitoring
 - Internal analysts, developers and administrators, plus external SME clients
 
@@ -23,7 +24,7 @@ Security objectives focus on protecting the confidentiality of financial data, m
 
 - [Company profile](01-Company-Profile/FinSecure-Analytics.md) — business model, infrastructure, key assets, users, locations and security objectives
 - [ISMS scope](docs/01-ISMS-Scope.md) — scope boundaries, information assets, assumptions, dependencies and review cycle
-- [Interested parties register](docs/02-Interested-Parties.md) — customers, employees, regulators, cloud providers, payment processors and business ownership requirements
+- [Interested parties register](docs/02-Interested-Parties.md) — customers, employees, regulators, cloud and identity providers and business ownership requirements; payment processing deliberately out of scope (no cardholder data, PCI DSS not applicable)
 - [Information security policy](docs/03-Information-Security-Policy.md) — confidentiality, integrity and availability principles, responsibilities, compliance and review
 - [Risk treatment plan](Risk-Treatment-Plan) — sample risk ratings and treatments covering password policy and log monitoring
 - [Control implementation checklist](Control-Implementation-Checklist) — access control, MFA, logging, incident response and backup checks

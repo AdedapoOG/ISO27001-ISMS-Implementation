@@ -8,7 +8,7 @@ This document defines the scope of the Information Security Management System (I
 ---
 
 ## 2. Organisation Overview
-FinSecure Analytics Ltd is a UK-based financial technology company providing financial data analytics services to SMEs. The company collects, processes and analyses client financial data through a cloud-based platform and generates reports for clients via its web platform.
+FinSecure Analytics Ltd is a UK-based financial technology company (approximately 80 staff, simulated) providing financial data analytics services to SMEs. The company collects, processes and analyses client financial data through a cloud-based platform and generates reports for clients via its web platform.
 
 ---
 
@@ -18,8 +18,8 @@ FinSecure Analytics Ltd is a UK-based financial technology company providing fin
 - The cloud-based financial data analytics platform (web application and internal database systems)
 - Data collection from SME clients, financial data processing and analysis, and report generation
 - User account management and authentication for internal staff and external SME clients
-- Cloud infrastructure (AWS/Azure, UK region)
-- Microsoft 365 email and collaboration services
+- Production cloud infrastructure on Amazon Web Services (AWS), UK region
+- Microsoft 365 email and collaboration services, with Microsoft Entra ID (Azure) for staff identity
 - Security monitoring via SIEM (Splunk)
 - Internal staff devices used to access in-scope systems
 
@@ -27,12 +27,13 @@ FinSecure Analytics Ltd is a UK-based financial technology company providing fin
 - Third-party cloud and platform infrastructure not controlled by FinSecure Analytics Ltd
 - SME clients' own devices, networks and systems
 - Services provided by clients or suppliers outside the analytics platform
+- Payment processing: FinSecure Analytics provides analytics only and does not process payments or store, process or transmit cardholder data; PCI DSS is therefore not applicable to this scope
 
 ---
 
 ## 4. Locations
-- Headquarters: United Kingdom
-- Cloud infrastructure: AWS/Azure (UK region)
+- Headquarters: single simulated HQ office in London, United Kingdom, with hybrid working; staff devices used to access in-scope systems are in scope
+- Production cloud infrastructure: AWS (UK region); identity/productivity: Microsoft 365 / Microsoft Entra ID
 
 ---
 
@@ -60,8 +61,8 @@ FinSecure Analytics Ltd is a UK-based financial technology company providing fin
 ---
 
 ## 8. Dependencies
-- Third-party cloud providers (AWS/Azure)
-- Microsoft 365
+- Amazon Web Services (AWS) for production hosting (UK region)
+- Microsoft 365 and Microsoft Entra ID for productivity and staff identity
 - SIEM provider (Splunk)
 - SME clients supplying financial data through the platform
 
