@@ -28,8 +28,8 @@ Security objectives focus on protecting the confidentiality of financial data, m
 - [Information security policy](docs/03-Information-Security-Policy.md) — confidentiality, integrity and availability principles, responsibilities, compliance and review
 - [Risk treatment plan](Risk-Treatment-Plan) — sample risk ratings and treatments covering password policy and log monitoring
 - [Control implementation checklist](Control-Implementation-Checklist) — access control, MFA, logging, incident response and backup checks
-- [Annex A control mapping](controls/Annex-A-Control-Mapping.md) — control-mapping workspace
-- [Evidence](evidence/README.md) — screenshots and diagrams workspace
+- [Annex A control mapping](controls/Annex-A-Control-Mapping.md) — draft mapping of all 93 Annex A controls (91 applicable, 2 not applicable, 0 implemented in simulation)
+- [Evidence](evidence/README.md) — [evidence index](evidence/evidence-index.md) (EV-01 to EV-20) distinguishing existing artefacts, simulated evidence, planned evidence and gaps
 
 ## Artefact status
 
@@ -41,9 +41,9 @@ Security objectives focus on protecting the confidentiality of financial data, m
 | Information security policy | Drafted |
 | Risk treatment plan | Draft — sample risks |
 | Control implementation checklist | Template — unchecked |
-| Annex A control mapping | Placeholder — to complete |
+| Annex A control mapping | Draft — all 93 controls mapped, in progress |
 | Statement of Applicability | Not started |
-| Evidence folder | Placeholder — to populate |
+| Evidence index | Draft — EV-01 to EV-20, in progress |
 
 ## Skills demonstrated
 
