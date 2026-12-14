@@ -126,7 +126,7 @@ Evidence IDs (EV-xx) link to the [evidence index](../evidence/evidence-index.md)
 ## Honest gaps and next steps
 - **No control is 'Implemented in simulation' yet** — the four drafted artefacts (profile, scope, interested parties, policy) partially support controls but do not complete any single Annex A control end-to-end. That is the accurate position, not a failure to hide.
 - Biggest clusters: physical controls (London HQ defined, arrangements undocumented), incident management (5.24–5.28, 6.8), secure development (8.25–8.33), and identity lifecycle detail (5.15–5.18, 8.2, 8.5) — the last being the project's stated focus and the natural next drafting priority.
-- Supplier controls (5.19–5.23) can draw on the separate simulated [TPRM project](https://github.com/AdedapoOG/Third-Party-Risk-Management-), but that is not FinSecure evidence until adapted and labelled as such.
+- Supplier controls (5.19–5.23) can draw on the separate simulated [TPRM project](https://github.com/AdedapoOG/Third-Party-Risk-Management), but that is not FinSecure evidence until adapted and labelled as such.
 - This mapping should feed a Statement of Applicability only after review; applicability decisions (especially 7.12 and 8.30) need owner confirmation in a real engagement — here, author review.
 
 *Simulated project. All organisations, suppliers and findings are fictional.*
